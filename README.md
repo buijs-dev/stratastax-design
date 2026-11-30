@@ -93,11 +93,12 @@ with `UPDATE_SNAPSHOTS=1 npm test`. `src/tokens.mjs` resolves the file with the 
 the stx compiler (references, modes, colour formats).
 
 [CI](.github/workflows/ci.yml) runs the tests on every push and pull request; after a push to `main` it asks
-stratastax-horizon to rebuild the documentation site (secret `DOCS_DISPATCH_TOKEN`, see
+stratastax-docs to rebuild the documentation site (secret `DOCS_DISPATCH_TOKEN`, see
 [ci-templates](https://github.com/buijs-dev/ci-templates#notify-repository)).
 
 ## Related Stratastax projects
 
 - [stratastax-flutter](https://github.com/buijs-dev/stratastax-flutter) - the Flutter framework; its stx compiler reads the tokens
-- [stratastax-horizon](https://github.com/buijs-dev/stratastax-horizon) - the documentation site, styled with these tokens
+- [stratastax-docs](https://github.com/buijs-dev/stratastax-docs) - the documentation site, styled with these tokens
+- [stratastax-horizon](https://github.com/buijs-dev/stratastax-horizon) - the product site, styled with these tokens
 - [ci-templates](https://github.com/buijs-dev/ci-templates) - the shared GitHub Actions
